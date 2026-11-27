@@ -1,7 +1,7 @@
 name: update
 
 on:
-  # Every Monday 04:37 UTC (= Beijing Monday 12:37)
+  # Every day 18:00 UTC (= Beijing 02:00)
   schedule:
     - cron: "37 4 * * 1"
   workflow_dispatch:

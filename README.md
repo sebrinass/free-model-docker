@@ -49,7 +49,7 @@ compose 说明：
 ## 更新模型 / 更新节奏
 
 - 容器内**不做自更新**：入口脚本启动时会把 `distribution: "managed"` 合并写进 `settings.json`（保留其它已有字段），该开关停掉 self-updater / 公告 feed / hot reload。升级 = 重建镜像。
-- 更新节奏：每周一 UTC 04:37（cron `37 4 * * 1`），GitHub Actions 自动拉最新上游 tag 重建 + 推送 + 冒烟测试；也可以在 Actions 页手动 `workflow_dispatch`（可指定版本）。
+- 更新节奏：每天北京时间 02:00（UTC 前一天 18:00，cron `0 18 * * *`），GitHub Actions 自动拉最新上游 tag 重建 + 推送 + 冒烟测试；也可以在 Actions 页手动 `workflow_dispatch`（可指定版本）。
 - 重建后如果上游模型列表变了，需要在章鱼点一次「同步模型」。
 
 ## 已知限制
