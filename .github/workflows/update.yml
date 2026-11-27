@@ -3,7 +3,7 @@ name: update
 on:
   # Every day 18:00 UTC (= Beijing 02:00)
   schedule:
-    - cron: "37 4 * * 1"
+    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       version:
